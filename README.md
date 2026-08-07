@@ -38,7 +38,7 @@ This mod lets you save the exact Yaw (horizontal) and Pitch (vertical) needed to
 - Add a record, set the angles, and hit **Навестись** (Aim).
 
 ## Lightmatica Configuration
-A ready-to-use Lightmatica config file for the stasis chamber setup is available here:  
+A ready-to-use Litematica config file for the stasis chamber setup is available here:  
 🔗 **[Insert your Litematica file link here]**
 
 
