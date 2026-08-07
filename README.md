@@ -17,9 +17,9 @@ RU **Клиентский мод для Fabric**, который помогае�
 - Нажмите **K**, чтобы открыть меню.
 - Добавьте запись, укажите нужные углы, нажмите **Навестись**.
 
-## Готовый конфиг для Lightmatica
+## Схема для Litematica
 Схема стазис‑камеры с бризом (файл для Litematica):  
-🔗 **[Вставьте сюда ссылку на ваш файл .litematic]**
+🔗 **https://mega.nz/file/u7QwTJZC#hYclE2gyUYSnSSKNvUShJ4dkaRkFeSsP6hA9WBsd02g**
 
 
 EN **Client-side Fabric mod** for precise camera aiming in Breeze stasis chambers.
@@ -37,9 +37,9 @@ This mod lets you save the exact Yaw (horizontal) and Pitch (vertical) needed to
 - Press **K** to open the menu.
 - Add a record, set the angles, and hit **Aim**.
 
-## Lightmatica Configuration
+## Litematica file
 A ready-to-use Litematica config file for the stasis chamber setup is available here:  
-🔗 **[Insert your Litematica file link here]**
+🔗 **https://mega.nz/file/u7QwTJZC#hYclE2gyUYSnSSKNvUShJ4dkaRkFeSsP6hA9WBsd02g**
 
 
 ---
