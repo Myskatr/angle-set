@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "angle-set",
+	"version": "${version}",
+	"name": "angle-set",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Myskat_"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/angle-set/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.myskat.AngleSet"
+		],
+		"client": [
+			"com.myskat.client.AngleSetClient"
+		]
+	},
+	"mixins": [
+		"angle-set.mixins.json",
+		{
+			"config": "angle-set.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
