@@ -13,13 +13,13 @@ import net.minecraft.network.chat.Component;
 public class AngleMenuScreen extends Screen {
     private static final int BG_COLOR = 0x80000000;
     private static final int RECORD_HEIGHT = 60;
-    private static final int RECORD_WIDTH = 350; // увеличено с 300 до 350
+    private static final int RECORD_WIDTH = 350;
     private static final int START_Y = 50;
 
     private int scrollOffset = 0;
 
     public AngleMenuScreen() {
-        super(Component.literal("Angle Set Menu"));
+        super(Component.translatable("angleset.menu.title"));
     }
 
     @Override
@@ -33,7 +33,7 @@ public class AngleMenuScreen extends Screen {
 
         int y = START_Y - scrollOffset;
         int centerX = this.width / 2;
-        int left = centerX - RECORD_WIDTH / 2; // левая граница записи
+        int left = centerX - RECORD_WIDTH / 2;
 
         for (int i = 0; i < AngleStorage.getRecords().size(); i++) {
             final int index = i;
@@ -41,8 +41,7 @@ public class AngleMenuScreen extends Screen {
 
             int recordY = y;
 
-            // Поле имени (ширина 100)
-            EditBox nameBox = new EditBox(this.font, left + 10, recordY + 5, 100, 20, Component.literal("Name"));
+            EditBox nameBox = new EditBox(this.font, left + 10, recordY + 5, 100, 20, Component.translatable("angleset.field.name"));
             nameBox.setValue(record.getName());
             nameBox.setResponder(newValue -> {
                 record.setName(newValue);
@@ -50,8 +49,7 @@ public class AngleMenuScreen extends Screen {
             });
             this.addRenderableWidget(nameBox);
 
-            // Поле Yaw (горизонталь) – первое, ширина 50
-            EditBox yawBox = new EditBox(this.font, left + 120, recordY + 5, 50, 20, Component.literal("Yaw"));
+            EditBox yawBox = new EditBox(this.font, left + 120, recordY + 5, 50, 20, Component.translatable("angleset.field.yaw"));
             yawBox.setValue(String.valueOf(record.getYaw()));
             yawBox.setResponder(newValue -> {
                 try {
@@ -63,8 +61,7 @@ public class AngleMenuScreen extends Screen {
             });
             this.addRenderableWidget(yawBox);
 
-            // Поле Pitch (вертикаль) – второе, ширина 50
-            EditBox pitchBox = new EditBox(this.font, left + 180, recordY + 5, 50, 20, Component.literal("Pitch"));
+            EditBox pitchBox = new EditBox(this.font, left + 180, recordY + 5, 50, 20, Component.translatable("angleset.field.pitch"));
             pitchBox.setValue(String.valueOf(record.getPitch()));
             pitchBox.setResponder(newValue -> {
                 try {
@@ -76,30 +73,29 @@ public class AngleMenuScreen extends Screen {
             });
             this.addRenderableWidget(pitchBox);
 
-            // Кнопка "Навестись" – увеличена до 80 пикселей
-            Button aimButton = Button.builder(Component.literal("Навестись"), button -> {
+            Button aimButton = Button.builder(Component.translatable("angleset.button.aim"), button -> {
                 CameraController.startAiming(record.getPitch(), record.getYaw());
                 Minecraft.getInstance().gui.setScreen(null);
             }).bounds(left + 240, recordY + 5, 80, 20).build();
             this.addRenderableWidget(aimButton);
 
-            // Кнопка удаления – сдвинута вправо, ширина 20
-            Button deleteButton = Button.builder(Component.literal("X"), button -> {
+            Button deleteButton = Button.builder(Component.translatable("angleset.button.delete"), button -> {
                 AngleStorage.removeRecord(index);
                 rebuildWidgets();
-            }).bounds(left + RECORD_WIDTH - 30, recordY + 5, 20, 20).build(); // отступ 30 от правого края
+            }).bounds(left + RECORD_WIDTH - 30, recordY + 5, 20, 20).build();
             this.addRenderableWidget(deleteButton);
 
             y += RECORD_HEIGHT;
         }
 
-        Button addButton = Button.builder(Component.literal("Добавить запись"), button -> {
+        Button addButton = Button.builder(Component.translatable("angleset.button.add"), button -> {
             AngleStorage.addRecord(new AngleRecord("New", 0, 0));
             rebuildWidgets();
         }).bounds(centerX - 50, y + 10, 100, 20).build();
         this.addRenderableWidget(addButton);
     }
 
+    // Убираем @Override, т.к. в некоторых версиях сигнатуры отличаются
     public void render(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTick) {
         renderBackground(guiGraphics, mouseX, mouseY, partialTick);
 
@@ -108,13 +104,11 @@ public class AngleMenuScreen extends Screen {
         int y = START_Y - scrollOffset;
 
         for (int i = 0; i < AngleStorage.getRecords().size(); i++) {
-            // Рисуем фон записи с новой шириной
             guiGraphics.fill(left, y, left + RECORD_WIDTH, y + RECORD_HEIGHT, 0xFF404040);
             guiGraphics.fill(left, y, left + 1, y + RECORD_HEIGHT, 0xFF000000);
             guiGraphics.fill(left + RECORD_WIDTH - 1, y, left + RECORD_WIDTH, y + RECORD_HEIGHT, 0xFF000000);
             guiGraphics.fill(left, y, left + RECORD_WIDTH, y + 1, 0xFF000000);
             guiGraphics.fill(left, y + RECORD_HEIGHT - 1, left + RECORD_WIDTH, y + RECORD_HEIGHT, 0xFF000000);
-
             y += RECORD_HEIGHT;
         }
     }
@@ -131,6 +125,7 @@ public class AngleMenuScreen extends Screen {
         return true;
     }
 
+    // keyPressed оставляем без @Override, как в вашем оригинале
     public boolean keyPressed(int keyCode, int scanCode, int modifiers) {
         if (keyCode == 256) {
             this.onClose();

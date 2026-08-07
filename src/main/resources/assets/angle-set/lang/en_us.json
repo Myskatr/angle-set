@@ -1,4 +1,11 @@
 {
   "key.angleset.openmenu": "Open Angle Menu",
-  "category.angleset": "Angle Set"
+  "category.angleset": "Angle Set",
+  "angleset.menu.title": "Angle Set Menu",
+  "angleset.field.name": "Name",
+  "angleset.field.yaw": "Yaw",
+  "angleset.field.pitch": "Pitch",
+  "angleset.button.aim": "Aim",
+  "angleset.button.delete": "X",
+  "angleset.button.add": "Add Record"
 }

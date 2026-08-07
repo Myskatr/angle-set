@@ -1,4 +1,11 @@
 {
   "key.angleset.openmenu": "Открыть меню углов",
-  "category.angleset": "Angle Set"
+  "category.angleset": "Angle Set",
+  "angleset.menu.title": "Меню углов обзора",
+  "angleset.field.name": "Название",
+  "angleset.field.pitch": "Pitch",
+  "angleset.field.yaw": "Yaw",
+  "angleset.button.aim": "Навестись",
+  "angleset.button.delete": "X",
+  "angleset.button.add": "Добавить запись"
 }
