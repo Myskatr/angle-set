@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "angle-set",
-	"version": "${version}",
+	"version": "1.0.0",
 	"name": "angle-set",
 	"description": "This is an example description! Tell everyone what your mod is about!",
 	"authors": [
