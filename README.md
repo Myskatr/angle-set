@@ -21,7 +21,7 @@ RU **Клиентский мод для Fabric**, который помогае�
 Схема стазис‑камеры с бризом (файл для Litematica):  
 🔗 **https://mega.nz/file/u7QwTJZC#hYclE2gyUYSnSSKNvUShJ4dkaRkFeSsP6hA9WBsd02g**
 
-
+---
 EN **Client-side Fabric mod** for precise camera aiming in Breeze stasis chambers.
 
 ## How it works
