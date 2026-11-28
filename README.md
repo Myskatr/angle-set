@@ -80,6 +80,8 @@
 Формат `.litematic` — это [Litematica](https://www.curseforge.com/minecraft/mc-mods/litematica).
 Версия: V1.01, VANILA, FABRIC.
 
+Зеркало (Mega): https://mega.nz/file/u7QwTJZC#hYclE2gyUYSnSSKNvUShJ4dkaRkFeSsP6hA9WBsd02g
+
 ### Файлы конфигурации
 
 - `config/angle-set-records.json` — записи углов
@@ -174,6 +176,8 @@ Setting it to `0` makes the rotation instant.
 The ready-made build is in [`docs/Stasis-Chamber-V1.01-VANILA-FABRIC.litematic`](docs/Stasis-Chamber-V1.01-VANILA-FABRIC.litematic).
 `.litematic` is the [Litematica](https://www.curseforge.com/minecraft/mc-mods/litematica) format.
 Version: V1.01, VANILA, FABRIC.
+
+Mirror (Mega): https://mega.nz/file/u7QwTJZC#hYclE2gyUYSnSSKNvUShJ4dkaRkFeSsP6hA9WBsd02g
 
 ### Config files
 
