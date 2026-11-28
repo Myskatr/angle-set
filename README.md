@@ -97,7 +97,7 @@
 
 ### Лицензия
 
-CC0-1.0
+MIT
 
 ---
 
@@ -194,4 +194,4 @@ The mod jar will appear in `build/libs/angle-set-<version>.jar`.
 
 ### License
 
-CC0-1.0
+MIT
