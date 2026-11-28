@@ -2,33 +2,19 @@
 	"schemaVersion": 1,
 	"id": "angle-set",
 	"version": "1.0.0",
-	"name": "angle-set",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Angle Set",
+	"description": "Меню быстрого наведения камеры на сохранённые углы (pitch/yaw). Для трюков со stasis-камерой и перл-телепортом.",
 	"authors": [
 		"Myskat_"
 	],
-	"contact": {
-		"homepage": "",
-		"sources": ""
-	},
 	"license": "CC0-1.0",
 	"icon": "assets/angle-set/icon.png",
-	"environment": "*",
+	"environment": "client",
 	"entrypoints": {
-		"main": [
-			"com.myskat.AngleSet"
-		],
 		"client": [
 			"com.myskat.client.AngleSetClient"
 		]
 	},
-	"mixins": [
-		"angle-set.mixins.json",
-		{
-			"config": "angle-set.client.mixins.json",
-			"environment": "client"
-		}
-	],
 	"depends": {
 		"fabricloader": ">=0.19.3",
 		"minecraft": "~26.2",
