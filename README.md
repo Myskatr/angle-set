@@ -62,7 +62,7 @@
 
 | Параметр | По умолчанию | Что делает |
 |---|---|---|
-| Длительность наводки, мс | 1000 | Длительность плавного доворота по умолчанию |
+| Длительность наводки, мс | 300 | Длительность плавного доворота по умолчанию |
 | Пауза перед взглядом вверх, мс | 3000 | Сколько ждать после доворота |
 | Плавное наведение | Вкл | Выключить — доворот происходит мгновенно |
 | Смотреть вверх после паузы | Вкл | Принудительный взгляд вверх |
@@ -159,7 +159,7 @@ the view angle has to be prepared in advance.
 
 | Option | Default | Description |
 |---|---|---|
-| Aim duration, ms | 1000 | Default duration of the smooth rotation |
+| Aim duration, ms | 300 | Default duration of the smooth rotation |
 | Pause before looking up, ms | 3000 | Wait time after the rotation |
 | Smooth aiming | On | Turn off for an instant snap |
 | Look up after pause | On | Force the view straight up |
