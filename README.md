@@ -1,5 +1,7 @@
 # angle-set
 
+**Версия 2.0.0** · Minecraft 26.2 (Fabric)
+
 [Русский](#русский) · [English](#english)
 
 ---

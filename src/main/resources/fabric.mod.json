@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "angle-set",
-	"version": "1.0.0",
+	"version": "2.0.0",
 	"name": "Angle Set",
 	"description": "Меню быстрого наведения камеры на сохранённые углы (pitch/yaw). Для трюков со stasis-камерой и перл-телепортом.",
 	"authors": [
